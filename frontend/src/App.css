@@ -1,0 +1,37 @@
+/* Ensure the body and html take up full height/width for better layout control */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* Styles for the main black navigation bar */
+.navbar-container {
+    display: flex;             /* Activates Flexbox */
+    justify-content: space-between; /* Pushes content to the ends of the bar */
+    align-items: center;       /* Vertically centers all items */
+    background-color: #000;    /* Sets the background to black */
+    padding: 10px 20px;        /* Adds space around the edges */
+    width: 100%;               /* Ensures the bar spans the full width */
+    box-sizing: border-box;    /* Ensures padding doesn't increase total width */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white; /* Make sure the logo text is visible on the black background */
+}
+
+/* Styles for the individual links */
+.nav-links {
+    display: flex;             /* Activates flexbox within the links container */
+    margin-left: auto;         /* **This pushes the links container to the far right** */
+    align-items: center;
+}
+
+.nav-links a{
+    color: rgb(255, 255, 255);               /* Sets the link color */
+    text-decoration: none;     /* Removes underlines */
+    padding: 0 15px;           /* Adds space to the left and right of each link */
+    font-size: 18px;
+}
